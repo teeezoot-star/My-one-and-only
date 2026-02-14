@@ -1,0 +1,88 @@
+unsaved changes 
+
+HTML Options
+1
+<!DOCTYPE html>
+2
+<html lang="en">
+3
+<head>
+4
+<meta charset="UTF-8">
+5
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+6
+<title>↔</title>
+7
+​
+8
+<style>
+9
+body {
+10
+    margin: 0;
+11
+    font-family: Arial, sans-serif;
+12
+    background: linear-gradient(135deg, #ffd6e7, #ffffff);
+13
+    overflow: hidden;
+14
+}
+15
+​
+16
+/* INTRO SCREEN */
+17
+#intro {
+18
+    position: fixed;
+19
+    width: 100%;
+20
+    height: 100%;
+21
+    background: linear-gradient(135deg, #ffb6d9, #ffffff);
+22
+    display: flex;
+23
+    justify-content: center;
+24
+    align-items: center;
+25
+    flex-direction: column;
+26
+    z-index: 10;
+27
+    text-align: center;
+28
+}
+29
+​
+30
+#intro h1 {
+31
+    color: #ff4d88;
+32
+}
+33
+​
+34
+.tap {
+35
+    margin-top: 20px;
+36
+    color: #ff4d88;
+37
+    font-size: 18px;
+38
+    animation: blink 1.5s infinite;
+39
+}
+!
+CSS
+CSS Options
+1
+JS
+JS Options
+1
